@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Salidas regenerables (se conservan las que se entregan)
+outputs/*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db

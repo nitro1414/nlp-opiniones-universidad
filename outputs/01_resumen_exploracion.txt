@@ -1,0 +1,23 @@
+PASO 1 — EXPLORACIÓN INICIAL
+
+Filas: 60
+Columnas: id, area, comentario, polaridad_referencia
+Valores vacíos por columna: {'id': 0, 'area': 0, 'comentario': 0, 'polaridad_referencia': 0}
+Comentarios vacíos: 0
+IDs duplicados: 0
+Comentarios duplicados: 0
+
+Comentarios por área:
+  - Docencia: 19
+  - Plataforma Virtual: 13
+  - Infraestructura: 13
+  - Atención Administrativa: 11
+  - Biblioteca: 4
+
+Comentarios por polaridad:
+  - Positiva: 23
+  - Negativa: 23
+  - Neutra: 14
+
+Promedio de palabras por comentario: 12.37
+Mínimo: 8 | Máximo: 17
