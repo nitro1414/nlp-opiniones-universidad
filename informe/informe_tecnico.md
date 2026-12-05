@@ -41,7 +41,7 @@ date: "Noviembre 2026"
 
 <br>
 
-**Repositorio GitHub:** [COMPLETAR — https://github.com/usuario/nlp-opiniones-universidad]
+**Repositorio GitHub:** https://github.com/nitro1414/nlp-opiniones-universidad
 
 **Video explicativo:** [COMPLETAR — https://youtu.be/XXXXXXXXXXX]
 
@@ -520,7 +520,7 @@ formulan las siguientes recomendaciones, ordenadas por impacto:
 
 | Herramienta | Versión / Modelo | Uso |
 |---|---|---|
-| **GitHub Copilot** (agente en VS Code) | Modelo de lenguaje de gran escala | Asistencia en la escritura del código Python, depuración de errores de entorno, diseño de las reglas del analizador de sentimiento y redacción del presente informe |
+| **DeepSeek** (asistente de IA) | Modelo de lenguaje de gran escala | Asistencia en la estructuración del proyecto, depuración del entorno, diseño del lexicón y de las reglas de contexto, y redacción del presente informe |
 
 ## A.2 Para qué se utilizó la IA
 
@@ -582,7 +582,7 @@ desarrollo:
 | Recurso | Enlace |
 |---|---|
 | Conversación compartida (Share link) | [COMPLETAR — enlace público de la conversación] |
-| Repositorio del proyecto | [COMPLETAR — https://github.com/usuario/nlp-opiniones-universidad] |
+| Repositorio del proyecto | https://github.com/nitro1414/nlp-opiniones-universidad |
 
 > **Declaración.** El estudiante declara que el uso de la inteligencia artificial
 > se limitó al apoyo descrito en esta sección, que comprendió y verificó todo el
